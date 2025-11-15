@@ -56,13 +56,15 @@ Haz click en el botón "Agregar al carrito" que se encuentra al final de cada ta
 
 - **🔐 Login**: Inicio de sesión de usuarios
 
-<img width="350" alt="Formulario de login" src="https://github.com/user-attachments/assets/7e696179-b7e1-4647-9092-71d23c3c4eea" />
+<img width="386" height="469" alt="image" src="https://github.com/user-attachments/assets/4250f434-a4ef-439e-963b-e36e3f68e748" />
 
 - **📍 Ubicación**: Dirección del local físico con mapa interactivo y horarios
 
 <img width="700" alt="Página de ubicación" src="https://github.com/user-attachments/assets/7d3b7316-6089-4b69-8041-8dff37e34abe" />
 
 ### Barra de Navegación
+
+<img width="814" height="92" alt="image" src="https://github.com/user-attachments/assets/0fc256f2-c9fd-4c07-83af-4dd4efef3616" />
 
 | Elemento | Función |
 |----------|---------|
