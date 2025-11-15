@@ -64,7 +64,7 @@ Haz click en el botón "Agregar al carrito" que se encuentra al final de cada ta
 
 ### Barra de Navegación
 
-<img width="614" height="92" alt="image" src="https://github.com/user-attachments/assets/0fc256f2-c9fd-4c07-83af-4dd4efef3616" />
+<img width="714" height="92" alt="image" src="https://github.com/user-attachments/assets/0fc256f2-c9fd-4c07-83af-4dd4efef3616" />
 
 | Elemento | Función |
 |----------|---------|
