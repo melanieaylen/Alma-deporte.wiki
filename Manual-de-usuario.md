@@ -2,8 +2,6 @@
 
 Tienda online de indumentaria deportiva femenina
 
-[![Netlify Status](https://img.shields.io/badge/deploy-netlify-00C7B7?style=flat&logo=netlify)](https://alma-deportes.netlify.app/)
-
 ## 📋 Descripción
 
 Alma Deporte es un emprendimiento de indumentaria deportiva femenina que ofrece distintos productos a través de su tienda online y local físico. Nuestra plataforma web permite a los clientes explorar el catálogo disponible y realizar compras de manera simple y segura.
