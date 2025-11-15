@@ -37,6 +37,7 @@ Visita nuestra tienda online en: **[https://alma-deportes.netlify.app/](https://
 ### 3. Agregar al Carrito
 
 Haz click en el botón "Agregar al carrito" que se encuentra al final de cada tarjeta de producto.
+<img width="220" height="416" alt="image" src="https://github.com/user-attachments/assets/a98a7aaf-62d5-453b-9ae9-c168224f5e16" />
 
 ## 📱 Funcionalidades
 
