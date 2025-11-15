@@ -112,7 +112,6 @@ USE almadeporte;
 
 3. **Crear las tablas:**
 
-#### Tabla PRODUCTOS
 ```sql
 CREATE TABLE clientes (
 	dni int(8) NOT NULL,
