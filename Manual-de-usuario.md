@@ -2,7 +2,7 @@
 Tienda online de indumentaria deportiva femenina
 
 ## 📋 Descripción
-Alma Deporte es un emprendimiento de indumentaria deportiva femenina que ofrece distintos productos a través de su tienda online y local físico. Nuestra plataforma web permite a los clientes explorar el catálogo disponible y realizar compras de manera simple y segura.
+Alma Deporte es un emprendimiento de indumentaria deportiva femenina que ofrece distintos productos a través de la tienda online y local físico. Nuestra plataforma web permite a los clientes explorar el catálogo disponible y realizar compras de manera simple y segura.
 
 ## 🎯 Objetivo
 Brindar a nuestros clientes una experiencia de compra simple, segura y eficiente, permitiendo acceder a nuestro catálogo de productos deportivos desde cualquier lugar y en cualquier momento.
