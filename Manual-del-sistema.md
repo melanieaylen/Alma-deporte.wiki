@@ -2,8 +2,8 @@
 
 ## 📋 Descripción del Sistema
 
-### Objetivo
-El objetivo de este sistema es gestionar eficientemente las ventas y el control de pedidos desde el contacto con el cliente hasta la entrega del producto. Incluyendo horarios de atención, modalidades de entrega, proveedores, beneficios para clientes fieles y más.
+### Introducción
+El sistema de Alma Deporte se encarga de gestionar eficientemente las ventas y el control de pedidos desde el contacto con el cliente hasta la entrega del producto. Incluyendo horarios de atención, modalidades de entrega, proveedores, beneficios para clientes fieles y más. Además el sistema trabaja sobre una pagina web la cual permite a los clientes realizar compras, ver las distintas categorías disponibles, y hacer consultas del local.
 
 ### Alcance
 El sistema abarca desde la venta en el local físico o pedido online hasta la entrega al cliente, incluyendo:
@@ -59,7 +59,6 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
 - De la tienda(estante, stock, ns, etc)
 
 ### Tablas Principales
-
 
 #### CLIENTES
 | Campo | Tipo de Dato |
