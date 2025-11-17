@@ -27,7 +27,14 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
 
 ## 🗄️ Base de Datos
 
+### Estructura
+- La venta de ropa (vendedor a cliente)
+- Los pedidos(de la tienda hasta el cliente)
+- Los proveedores(relación como proveen en la tienda y hasta ahí)
+- De la tienda(estante, stock, ns, etc)
+
 ### Tablas Principales
+
 
 #### CLIENTES
 | Campo | Tipo de Dato |
