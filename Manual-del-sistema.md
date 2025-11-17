@@ -25,6 +25,30 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
 ### Base de Datos
 - **XAMPP MySQL**
 
+## 🛠️ Estructura React 
+
+> public (archivos de imagen)
+  > imagenes 
+  > ropa
+> src (archivos JSX, JS, HTML y CSS)
+  > componentes
+    > Encabezado.jsx
+    > TarjetaProducto.jsx
+  > carrito
+    > CarritoMensaje.jsx
+  > datos 
+    > producto.js
+  > paginas 
+    > Ayuda.jsx
+    > Categorias.jsx 
+    > Inicio.jsx
+    > ListaPorductos.jsx 
+    > Login.jsx
+    > Ofertas.jsx 
+    > Ubicacion.jsx
+  > App.css (guarda todo el css de la web)
+  > App.jsx (Main)
+
 ## 🗄️ Base de Datos
 
 ### Estructura
