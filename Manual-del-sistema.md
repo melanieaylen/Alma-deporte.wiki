@@ -15,10 +15,10 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
 
 ## 🛠️ Tecnologías de Desarrollo
 
-### Frontend
+### Frontend (aspecto visual)
 - **React**: JavaScript, HTML y CSS
 
-### Backend
+### Backend (logica y procesamiento de datos)
 - **Node.js** LTS
 - **npm**
 
