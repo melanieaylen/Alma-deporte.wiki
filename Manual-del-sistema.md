@@ -26,7 +26,7 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
 - **XAMPP MySQL**
 
 ## 🛠️ Estructura React 
-
+```
 > public (archivos de imagen)
   > imagenes 
   > ropa
@@ -48,6 +48,7 @@ El sistema abarca desde la venta en el local físico o pedido online hasta la en
     > Ubicacion.jsx
   > App.css (guarda todo el css de la web)
   > App.jsx (Main)
+```
 
 ## 🗄️ Base de Datos
 
